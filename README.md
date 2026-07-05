@@ -1,2 +1,2 @@
 # CCNA
-CCNA 200-301 study notes, labs, and scripts supporting networking certification preparation.
+CCNA 200-301 chapter summaries, key terms, and command references for networking certification study.
