@@ -1,2 +1,2 @@
 # CCNA
-Get ready for CCNA 200-301.
+CCNA 200-301 study notes, labs, and scripts supporting networking certification preparation.
